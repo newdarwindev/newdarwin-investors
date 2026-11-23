@@ -1,0 +1,546 @@
+[
+  {
+    "category": "Closest alternatives",
+    "name": "CofounderOS",
+    "source": "https://docs.cofounder.co/get-started/connect-an-agent",
+    "capability": "Works inside ChatGPT, Claude and coding agents through MCP or CLI.",
+    "question": "Compare retaining the incumbent chat and adding a recurring private-desktop task. Win only if verification, recovery and total setup effort improve.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Lindy",
+    "source": "https://www.lindy.ai/docs/teammate/watch-and-learn",
+    "capability": "Converts a narrated demonstration into a reusable skill and routine.",
+    "question": "Compare the same taught procedure after a screen change: time to recover, authority checks and correctness of the output.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Sola",
+    "source": "https://www.sola.ai/",
+    "capability": "Screen recording to repeatable, adaptable enterprise automation.",
+    "question": "Run a changed-screen challenge against its configured workflow. Compare maintenance hours and verified completion, not the quality of the recording.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Tasklet",
+    "source": "https://tasklet.ai/learn/guide",
+    "capability": "Persistent agents, triggers and workflows spanning apps and browser operations.",
+    "question": "Add one no-API private-desktop step without rebuilding the surrounding workflow. Measure migration and support time against Tasklet.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Simular Sai",
+    "source": "https://platform.simular.ai/",
+    "capability": "General desktop and browser operation on managed or customer devices.",
+    "question": "Run the same approved desktop job on comparable machines and budgets. Compare repeat-run verification, rescue effort and cost.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Gumloop",
+    "source": "https://www.gumloop.com/products/browser",
+    "capability": "No-code workflows, account handoffs and browser session audit.",
+    "question": "Keep the customer's existing flow; replace one fragile step. Measure valid outcomes after expiry and the time to return control.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Skyvern",
+    "source": "https://www.skyvern.com/products",
+    "capability": "Browser agents and reusable learned workflows.",
+    "question": "In a synthetic fixture where a write succeeds but acknowledgment is lost, compare independently observed effects, duplicates and time to resolve uncertainty.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Notte",
+    "source": "https://www.notte.cc/",
+    "capability": "Developer platform for running and deploying browser agents.",
+    "question": "Use its browser stack as the control. Compare the extra work to check identity, read back a result and manage a private desktop alongside it.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Cyberdesk",
+    "source": "https://www.cyberdesk.io/",
+    "capability": "Windows computer use with caching, retries and an SDK.",
+    "question": "A strong same-task baseline for legacy Windows work. Test mixed-OS cost, mutation recovery and independent verification; don't assume caching is unique.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Autotab",
+    "source": "https://www.autotab.com/",
+    "capability": "Local browser agent taught by recordings or documents.",
+    "question": "Give both a narrated workflow and interrupt the next run. Compare correction and validation effort, not whether either can follow the demo.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Automat Workforce and Ace",
+    "source": "https://www.runautomat.com/workforce",
+    "capability": "Managed onboarding and operations across existing tools.",
+    "question": "Compare whole-pilot cost including vendor support, not token spend. Win where a customer needs inspectable, operator-owned evidence and lower ongoing support.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Twin",
+    "source": "https://twin.so/solutions/operations/",
+    "capability": "Cross-system operations agents for sync, reconciliation and reporting.",
+    "question": "Give both the same reconciliation with mismatched inputs and account expiry. Independently score exact outputs and rescues.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "General assistants",
+    "name": "ChatGPT Work",
+    "source": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+    "capability": "Scheduled and triggered work, apps, and signed-in browser tasks.",
+    "question": "The default control for buyers already using Work. If time, quality and recovery are good enough, keep using it without adding us.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "General assistants",
+    "name": "Claude Cowork, Skills and Claude in Chrome",
+    "source": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
+    "capability": "Recurring work, reusable skills and browser actions using existing sessions.",
+    "question": "Use the configured shortcut as the baseline. Verify destination state after a lost response before crediting a completion.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "General assistants",
+    "name": "Manus",
+    "source": "https://manus.im/blog/manus-preferred-browser",
+    "capability": "Can reuse a chosen signed-in browser with the right extensions and network access.",
+    "question": "Demonstrate value beyond a browser that stays signed in: accountable resume and independent readback across a private desktop and browser.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "General assistants",
+    "name": "Perplexity Computer",
+    "source": "https://www.perplexity.ai/products/computer",
+    "capability": "General multi-step execution through agents, tools and scheduling.",
+    "question": "Compare one repeatable operations job rather than research or deliverable breadth. Measure how often a human must correct or verify the outcome.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "General assistants",
+    "name": "Genspark Claw",
+    "source": "https://www.genspark.ai/helpcenter/genspark-claw",
+    "capability": "Cloud or local assistant with apps, memory and skills.",
+    "question": "Local execution is table stakes, not the distinction. Compare revocation and correct-world-state proof over repeated work.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Microsoft Copilot Studio",
+    "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use",
+    "capability": "Computer use, managed credentials and session monitoring in the Microsoft ecosystem.",
+    "question": "Test a genuinely mixed Linux desktop and browser job. If Microsoft's existing governance and flows already cover it, don't add another platform.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Microsoft Power Automate",
+    "source": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-unattended-desktop-flows",
+    "capability": "Unattended Windows desktop flows plus retriable work queues.",
+    "question": "Compare the cost to maintain a fragile UI path. Preserve the stable parts of the incumbent flow.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "UiPath Maestro",
+    "source": "https://docs.uipath.com/maestro/automation-cloud/latest/user-guide/maestro-integration-with-the-uipath-ecosystem",
+    "capability": "Mature RPA, process discovery and lifecycle controls.",
+    "question": "Compare one expensive exception against configured robots, queues and destination readback. Don't claim UiPath can't implement the checks.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "n8n",
+    "source": "https://n8n.io/",
+    "capability": "Composable workflow automation with integrations and self-hosting options.",
+    "question": "Already a viable orchestration layer. Compete only on the cost of adding and operating a guarded UI step.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Optezo",
+    "source": "https://optezo.com/",
+    "capability": "Managed process automation and onboarding comparator.",
+    "question": "Benchmark time to the first verified outcome and ongoing support, including the incumbent's human service.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "GetMyInvoices",
+    "source": "https://www.getmyinvoices.com/",
+    "capability": "Specialist invoice collection and account integrations.",
+    "question": "Prefer the specialist when this is just invoice retrieval. Compare only when an unusual account or desktop remains outside its path.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "SAP Ariba",
+    "source": "https://www.sap.com/products/spend-management/ariba.html",
+    "capability": "Specialized procurement and supplier processes.",
+    "question": "Do not replace a procurement system of record. Compare only a cross-system exception its native workflow does not already handle.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Siteline",
+    "source": "https://www.siteline.com/",
+    "capability": "Specialized construction billing and payment workflows.",
+    "question": "A focused vertical wins when customers can standardize on it; test only remaining cross-system work outside that boundary.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Zoom AI Companion and Custom AI",
+    "source": "https://www.zoom.com/en/products/custom-ai/",
+    "capability": "Native meeting insights, workflows and connected AI agents.",
+    "question": "Keep the call on Zoom. Verify two separately authorized real desktop views and a corroborated outcome, not meeting summaries.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Google Meet with Gemini",
+    "source": "https://support.google.com/meet/answer/16024610",
+    "capability": "Real-time meeting Q&A and Workspace-aware context.",
+    "question": "Test current state on an approved desktop the transcript cannot see. If the evidence is already in Workspace, Gemini is the natural choice.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Microsoft Teams Copilot",
+    "source": "https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams",
+    "capability": "Native meeting Q&A, summaries and Microsoft follow-up workflows.",
+    "question": "Compare a scoped non-Microsoft desktop check with existing Teams plus dashboards and notes. If they suffice, no new product is needed.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Loom Record for AI Agents",
+    "source": "https://support.atlassian.com/loom/docs/record-for-agent/",
+    "capability": "Narrated capture can produce an action plan that an agent can execute.",
+    "question": "Compare time to independent reproduction in an isolated desktop while the expert is present, not time to write an SOP.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Scribe",
+    "source": "https://support.scribehow.com/hc/en-us/articles/9008025006749-Basics-How-to-create-a-Scribe-using-Chrome-or-Edge",
+    "capability": "Automatically creates visual procedures from actions.",
+    "question": "Scribe wins if the deliverable is a guide. Test independently checked execution when a guide alone cannot answer the question.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Recall.ai",
+    "source": "https://docs.recall.ai/docs/bot-overview",
+    "capability": "Cross-provider meeting media, attendance and interaction APIs.",
+    "question": "A possible supplier and a build-it alternative. Compare the complete path from meeting request through scoped access and independent outcome verification.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "Browser Use",
+    "source": "https://github.com/browser-use/browser-use",
+    "capability": "Browser agent and infrastructure with reusable profiles.",
+    "question": "Possible execution layer, not a full product replacement. Use a strong implementation as the browser baseline.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "Workflow Use",
+    "source": "https://github.com/browser-use/workflow-use",
+    "capability": "Workflow generation and replay from browser demonstrations.",
+    "question": "Compare replay after drift and recovery policy. Preserve the distinction between successful replay and a verified business effect.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "Browserbase and Stagehand",
+    "source": "https://github.com/browserbase/stagehand",
+    "capability": "Hosted browser tooling and scriptable primitives for browser agents.",
+    "question": "Build a serious developer benchmark, then compare the glue required around desktop scope, approvals and independent receipts.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "Kernel Managed Auth",
+    "source": "https://www.kernel.sh/blog/auth",
+    "capability": "Managed browser authentication and profiles.",
+    "question": "Potential substrate. Test identity and permission binding at the workflow layer, not just a successful login.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "etchplan",
+    "source": "https://github.com/Egoist-Machines/etchplan",
+    "capability": "Open-source research on consolidating repeat work into reusable plans.",
+    "question": "Compare portability, regression resistance and retention of exact authority; consider incorporating the approach where it helps.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "Microsoft Record-and-Run",
+    "source": "https://github.com/microsoft/Record-and-Run",
+    "capability": "Research on recording and replaying browser workflows.",
+    "question": "Mechanism benchmark; test effect verification and error recovery separately from fidelity of the recorded actions.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "Temporal",
+    "source": "https://docs.temporal.io/durable-execution",
+    "capability": "Durable workflow execution and replay.",
+    "question": "Runspindle uses this foundation. Compare a custom Temporal build for app-specific effect verification, not whether state survives a worker failure.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Components and research",
+    "name": "DSPy",
+    "source": "https://dspy.ai/learn/optimization/optimizers/",
+    "capability": "Optimization of model programs against examples and metrics.",
+    "question": "A component, not a moat or competing product. Compare the candidate to the existing executor on held-out verified outcomes.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Engram",
+    "source": "https://get-engram.dev/",
+    "capability": "Previously investigated early-stage workflow automation.",
+    "question": "Track maturity and validate availability before any commercial comparison.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Gui",
+    "source": "https://trygui.com/",
+    "capability": "Previously investigated early-stage computer-use automation.",
+    "question": "Treat as a watchlist candidate until a reproducible workload test is possible.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Tapero",
+    "source": "https://tapero.io/",
+    "capability": "Previously investigated early-stage workflow automation.",
+    "question": "Track maturity; do not infer performance or adoption from its product positioning.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Airtop",
+    "source": "https://github.com/airtop-ai",
+    "capability": "Historical managed browser comparison.",
+    "question": "Historical reference only; confirm present commercial availability before treating it as a buying alternative.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "AI Software Factory",
+    "source": "https://github.com/coleam00/ai-software-factory",
+    "capability": "Repository-native software delivery workflows and agent coordination.",
+    "question": "Compare engineering workflow orchestration only; not a buyer alternative for approved operations across desktops.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "SWE-AF",
+    "source": "https://github.com/Agent-Field/SWE-AF",
+    "capability": "Software engineering agent factory.",
+    "question": "Benchmark coding task coordination, not repeated vendor-portal execution.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "BeeverForge",
+    "source": "https://github.com/BeeverForge/beeverforge-oss",
+    "capability": "Software factory project.",
+    "question": "Compare developer workflow architecture, not day-to-day customer operations.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Loki Mode",
+    "source": "https://github.com/asklokesh/loki-mode",
+    "capability": "Multi-agent software delivery workflows.",
+    "question": "Compare agent orchestration and project handoff, not observed real-world business effects.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "OpenAI Symphony",
+    "source": "https://github.com/openai/symphony",
+    "capability": "Issue-driven coding agent orchestration with isolated workspaces.",
+    "question": "A reference for task isolation and assignment. The commercial target here is recurring work outside the issue tracker.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "MetaGPT",
+    "source": "https://github.com/FoundationAgents/MetaGPT",
+    "capability": "Role-based multi-agent software development.",
+    "question": "Compare role coordination; do not count simulated role output as independent readback.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Kilroy",
+    "source": "https://github.com/danshapiro/kilroy",
+    "capability": "Coding workflow and harness project.",
+    "question": "Architecture comparison for repeatable pipeline checks, not a direct operations substitute.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "StrongDM Attractor",
+    "source": "https://github.com/strongdm/attractor",
+    "capability": "Agent harness and software delivery reference.",
+    "question": "Use as an architecture benchmark for orchestrating bounded tasks.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "OpenZot Arcade",
+    "source": "https://github.com/openzot/arcade",
+    "capability": "Software factory orchestration project.",
+    "question": "Adjacent engineering surface; verify real scope before comparing buyer outcomes.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Software Factory operator and Zuul",
+    "source": "https://github.com/softwarefactory-project/sf-operator",
+    "capability": "CI infrastructure operator and gating ecosystem.",
+    "question": "Infrastructure alternative for repository gates, not for authenticated desktop workflows.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Paradev",
+    "source": "https://github.com/ParadevAI/Paradev",
+    "capability": "Parallel agent development tooling.",
+    "question": "Compare work isolation and developer throughput, not cross-app operations.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "NeoSigma Auto-Harness",
+    "source": "https://github.com/neosigmaai/auto-harness",
+    "capability": "Agent harness optimization project.",
+    "question": "Compare reproducible improvement and evaluation mechanisms, not incumbent usability.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Leeroo Kapso",
+    "source": "https://github.com/Leeroo-AI/kapso",
+    "capability": "Agentic software and experiment tooling.",
+    "question": "Compare experiment workflow architecture, not whether it can replace a buyer's operational systems.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Factory",
+    "source": "https://factory.com/",
+    "capability": "Commercial engineering agent platform.",
+    "question": "Compare agent-to-team handoff for coding. A different purchase from operations reconciliation.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Linear",
+    "source": "https://linear.app/",
+    "capability": "Issue management and engineering workflow coordination.",
+    "question": "A possible source of tasks and approvals, not a substitute for verified action on an external desktop.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Paperclip",
+    "source": "https://paperclip.ing/",
+    "capability": "Agent-team coordination and operating controls.",
+    "question": "A complementary orchestration benchmark. Verify actual destination results separately.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Qodo",
+    "source": "https://www.qodo.ai/",
+    "capability": "AI code review and engineering quality tooling.",
+    "question": "Compare repo review or evidence only; not a direct recurring business task competitor.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Agiblocks",
+    "source": "https://www.agiboo.com/",
+    "capability": "Commodity trade and risk management.",
+    "question": "Keep the specialist where it fits. The fictional comparison concerns checking a result across quoting, ERP and delivery records.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Interos",
+    "source": "https://www.interos.ai/solutions/continuous-risk-management",
+    "capability": "Supply-chain risk and visibility.",
+    "question": "Use the specialist for supplier mapping; conceptually compare only cross-app exception handling.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Surecomp RIVO",
+    "source": "https://surecomp.com/solutions/for-financial-institutions/rivo-for-financial-institutions/",
+    "capability": "Trade finance and guarantee workflows.",
+    "question": "Specialist system stays in place. A synthetic proof would check the resulting records across systems.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "ICE Bonds Portfolio Auction",
+    "source": "https://www.ice.com/fixed-income-data-services/fixed-income/ice-bonds/portfolio-auction",
+    "capability": "Bond auction and execution infrastructure.",
+    "question": "Historical concept benchmark only; no trading automation, licensed data access or production result is claimed.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "WALDHORN.AI",
+    "source": "https://waldhorn.ai/for/creators",
+    "capability": "Royalty reporting and audit tools.",
+    "question": "Use the specialist for royalty analysis. The case concept only checks a difference across reports and payment records.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Finastra Loan IQ",
+    "source": "https://www.finastra.com/lending/solutions/loan-iq",
+    "capability": "Commercial lending and servicing systems.",
+    "question": "The specialist owns interest and servicing workflows. The concept is independent reconciliation, not a replacement.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Fund Recs",
+    "source": "https://www.fundrecs.com/",
+    "capability": "Fund operations and reconciliation.",
+    "question": "Use it for supported fund reconciliations. Consider an added step only for an independently verified cross-provider exception.",
+    "sourceLabel": "Official source"
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "DTCC ClaimConnect",
+    "source": "https://files.dtcc.com/download/assets/ClaimConnect/01c8785e369611f096905e09fb65ecc7",
+    "capability": "Bilateral claim matching and settlement infrastructure.",
+    "question": "A specialist benchmark only. The concept concerns checking evidence before or after a claim, not performing settlement.",
+    "sourceLabel": "Official source"
+  }
+]
