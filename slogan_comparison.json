@@ -1,0 +1,485 @@
+[
+  {
+    "category": "Closest alternatives",
+    "name": "CofounderOS",
+    "source": "https://cofounder.co/",
+    "copy": "“Cofounder lets you run an entire company with AI”",
+    "contrast": "Run the company with agents, not improve the models behind them."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Lindy",
+    "source": "https://www.lindy.ai/",
+    "copy": "“Hire Lindy, get it done.”",
+    "contrast": "Sells delegation to a teammate, not the improvement mechanism."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Sola",
+    "source": "https://www.sola.ai/",
+    "copy": "“A new era of process automation”",
+    "contrast": "Enterprise process automation across apps, not agent training."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Tasklet",
+    "source": "https://tasklet.ai/",
+    "copy": "“Give your company a team of AI employees”",
+    "contrast": "Buy recurring work and a team interface, not simulation or post-training."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Simular Sai",
+    "source": "https://www.simular.ai/",
+    "copy": "“Offload your endless screen work to Sai.”",
+    "contrast": "Closest on desktop execution; the public line sells relief from screen work."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Gumloop",
+    "source": "https://www.gumloop.com/products/browser",
+    "copy": "“A real browser for every agent”",
+    "contrast": "Gives agents a browser and access controls rather than improving their models."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Skyvern",
+    "source": "https://www.skyvern.com/",
+    "copy": "“AI agents to automate workflows on any website.”",
+    "contrast": "Sells broad browser coverage; the headline is about where work runs."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Notte",
+    "source": "https://www.notte.cc/",
+    "copy": "“Notte provides all your AI needs to program the web”",
+    "contrast": "Sells browser, identity, and runtime infrastructure."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Cyberdesk",
+    "source": "https://www.cyberdesk.io/",
+    "copy": "“The computer use agent for Windows”",
+    "contrast": "Close on repeat desktop work; the headline makes the Windows niche concrete."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Autotab",
+    "source": "https://www.autotab.com/",
+    "copy": "“Get work done well”",
+    "contrast": "Leads with quality of execution; teaching workflows is the supporting story."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Automat Workforce / Ace",
+    "source": "https://www.runautomat.com/",
+    "copy": "“Hire Ace your AI teammate”",
+    "contrast": "A teammate and managed operations, rather than a model-improvement layer."
+  },
+  {
+    "category": "Closest alternatives",
+    "name": "Twin",
+    "source": "https://twin.so/solutions/operations/",
+    "copy": "“AI operations agent: automate repetitive business processes”",
+    "contrast": "Owns recurring operations; the promise is business work done."
+  },
+  {
+    "category": "General assistants",
+    "name": "ChatGPT Work",
+    "source": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+    "copy": "“ChatGPT is now a partner for your most ambitious work” (launch headline)",
+    "contrast": "A broad work partner; Plurai sells infrastructure for teams building agents."
+  },
+  {
+    "category": "General assistants",
+    "name": "Claude Cowork / Skills / Chrome",
+    "source": "https://claude.com/product/cowork",
+    "copy": "“The work behind your best work”; [Chrome](https://claude.com/claude-in-chrome): “A helping hand across all your tabs”",
+    "contrast": "Delegation and browser assistance; Skills are reusable instructions, not a separate slogan here."
+  },
+  {
+    "category": "General assistants",
+    "name": "Manus",
+    "source": "https://manus.im/",
+    "copy": "“Less structure, more intelligence.”",
+    "contrast": "Closest wording on intelligence, but sells flexible general execution."
+  },
+  {
+    "category": "General assistants",
+    "name": "Perplexity Computer / Teammates",
+    "source": "https://www.perplexity.ai/products/computer",
+    "copy": "“Chat answers. Agents do tasks. Computer works.”; [Teammates](https://www.perplexity.ai/en-GB/hub/products/teammates): “Teammates work for you”",
+    "contrast": "A persistent digital worker and teammates, not a training system."
+  },
+  {
+    "category": "General assistants",
+    "name": "Genspark Claw",
+    "source": "https://www.genspark.ai/helpcenter/genspark-claw",
+    "copy": "“your first AI employee”",
+    "contrast": "Another employee promise, not an improvement loop."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Microsoft Copilot Studio",
+    "source": "https://www.microsoft.com/en-us/copilot/products/copilot-studio",
+    "copy": "“Revitalize your business processes”",
+    "contrast": "Sells agent creation and process modernization."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Microsoft Power Automate",
+    "source": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+    "copy": "“Automate and optimize business processes”",
+    "contrast": "Optimizes business processes, not agent models."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "UiPath Maestro",
+    "source": "https://www.uipath.com/product/maestro",
+    "copy": "“Run the processes your business depends on”",
+    "contrast": "Orchestration and operational continuity, not self-improvement."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "n8n",
+    "source": "https://n8n.io/",
+    "copy": "“Build the agent. Understand its workflow.”",
+    "contrast": "Sells visibility and control over workflows."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Optezo",
+    "source": "https://optezo.com/",
+    "copy": "“End-to-End Intelligent Automation Services”",
+    "contrast": "A managed service instead of a layer teams integrate."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "GetMyInvoices",
+    "source": "https://www.getmyinvoices.com/en/",
+    "copy": "“All invoices. Collected automatically. Exported seamlessly.”",
+    "contrast": "A narrow, concrete result; a strong example of outcome-first copy."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "SAP Ariba",
+    "source": "https://www.sap.com/products/spend-management/procure-to-pay-software.html",
+    "copy": "“View and manage all your spend through a unified procure-to-pay process”",
+    "contrast": "Sells procurement visibility and control, not general agent capability."
+  },
+  {
+    "category": "Enterprise and vertical",
+    "name": "Siteline",
+    "source": "https://www.siteline.com/",
+    "copy": "“Construction Billing Software for Subcontractors”",
+    "contrast": "Names the exact buyer and job. More specific than Plurai’s category claim."
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Zoom AI Companion / Custom AI",
+    "source": "https://www.zoom.com/en/blog/zoom-ai-companion-zoommate/",
+    "copy": "“move work from conversation to completion” (ZoomMate launch copy)",
+    "contrast": "Competes with Meeting Lab on acting from meeting context."
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Google Meet with Gemini",
+    "source": "https://support.google.com/meet/answer/16024610",
+    "copy": "“Ask Gemini in Google Meet” (feature heading)",
+    "contrast": "Ask about an ongoing meeting; not an agent test or training layer."
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Microsoft Teams Copilot",
+    "source": "https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams",
+    "copy": "“Catch up on meetings with Microsoft Copilot in Teams” (feature heading)",
+    "contrast": "Meeting recall and follow-up, not repeat-work execution."
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Loom Record for AI Agents",
+    "source": "https://support.atlassian.com/loom/docs/record-for-agent/",
+    "copy": "“turns your selected screen recordings into high-fidelity instructions for AI agents” (description)",
+    "contrast": "Turns a demonstration into instructions, not a post-training dataset by default."
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Scribe",
+    "source": "https://scribe.com/",
+    "copy": "“The best teams & AI agents run on Scribe”",
+    "contrast": "Captures workflow knowledge for people and agents."
+  },
+  {
+    "category": "Meeting and teach-back",
+    "name": "Recall.ai",
+    "source": "https://www.recall.ai/",
+    "copy": "“The API to get transcripts, recordings, and metadata from meetings.”",
+    "contrast": "Provides meeting data; an input or supplier, not the execution layer."
+  },
+  {
+    "category": "Components and research",
+    "name": "Browser Use",
+    "source": "https://browser-use.com/",
+    "copy": "“Browser agents and cloud browsers.”",
+    "contrast": "Developer infrastructure for operating the browser."
+  },
+  {
+    "category": "Components and research",
+    "name": "Workflow Use",
+    "source": "https://github.com/browser-use/workflow-use",
+    "copy": "“Create and run workflows (RPA 2.0)” (repo description)",
+    "contrast": "Repeatable browser workflows, not improvement through model training."
+  },
+  {
+    "category": "Components and research",
+    "name": "Browserbase / Stagehand",
+    "source": "https://www.stagehand.dev/",
+    "copy": "“Stagehand is the SDK for browser agents.”",
+    "contrast": "Developer SDK and browser primitives rather than an improvement loop."
+  },
+  {
+    "category": "Components and research",
+    "name": "Kernel Managed Auth",
+    "source": "https://www.kernel.sh/blog/auth",
+    "copy": "“Only give agents an authenticated browser” (feature heading)",
+    "contrast": "Solves scoped authentication, not the task or training."
+  },
+  {
+    "category": "Components and research",
+    "name": "etchplan",
+    "source": "https://github.com/Egoist-Machines/etchplan/blob/main/llms.txt",
+    "copy": "“Compile agent workflows into efficient, safe, auditable execution plans.”",
+    "contrast": "One of the closest on cheaper repeats; compiles traces rather than post-training models."
+  },
+  {
+    "category": "Components and research",
+    "name": "Microsoft Record-and-Run",
+    "source": "https://github.com/microsoft/Record-and-Run",
+    "copy": "“Just record, generate, and run.”",
+    "contrast": "The closest short line about turning a demo into execution."
+  },
+  {
+    "category": "Components and research",
+    "name": "Temporal",
+    "source": "https://temporal.io/",
+    "copy": "“The world’s best AI runs on Temporal”",
+    "contrast": "Durable execution underneath agents; a build-vs-buy benchmark and potential component."
+  },
+  {
+    "category": "Components and research",
+    "name": "DSPy",
+    "source": "https://dspy.ai/",
+    "copy": "“Program, don't prompt, your LLMs”",
+    "contrast": "Optimization toolkit; closer to Refinery and Plurai than to the end-user work product."
+  },
+  {
+    "category": "Components and research",
+    "name": "Apache Airflow",
+    "source": "https://airflow.apache.org/",
+    "copy": "“programmatically author, schedule and monitor workflows” (project description)",
+    "contrast": "Additional prior benchmark: workflow orchestration, not agent model improvement."
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Engram",
+    "source": "https://get-engram.dev/",
+    "copy": "“Browser automation without runtime AI”",
+    "contrast": "Direct overlap on lower repeat cost by omitting model calls on replay."
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Gui",
+    "source": "https://trygui.com/",
+    "copy": "“Autopilot your most boring tasks.”; “Demo once, delegate forever”",
+    "contrast": "Strongest direct overlap with a teach-once slogan."
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Tapero",
+    "source": "https://tapero.io/",
+    "copy": "“Turn Your Browser Into an AI Worker”",
+    "contrast": "Makes the browser the worker; leads with execution, not how it learns."
+  },
+  {
+    "category": "Watchlist and historical",
+    "name": "Airtop",
+    "source": "https://www.airtop.ai/",
+    "copy": "“Deploy agents that automate every part of your business.”",
+    "contrast": "Its supporting copy also promises compilation and cheaper recurring runs; a close economic comparison."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "AI Software Factory",
+    "source": "https://github.com/coleam00/ai-software-factory",
+    "copy": "“You plan the release, the factory builds it, you test it in staging.” (repo description)",
+    "contrast": "A software-release pipeline, not work across business apps."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "SWE-AF",
+    "source": "https://github.com/Agent-Field/SWE-AF",
+    "copy": "“Autonomous software engineering fleet of AI agents for production-grade PRs” (repo description)",
+    "contrast": "Multi-agent engineering with pull requests as the output."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "BeeverForge",
+    "source": "https://github.com/BeeverForge/beeverforge-oss",
+    "copy": "“An autonomous software factory: tickets in, reviewed pull requests out.” (repo description)",
+    "contrast": "A clear input-to-output promise for coding work."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Loki Mode",
+    "source": "https://github.com/asklokesh/loki-mode",
+    "copy": "“Autonomous software factory.” (repo description)",
+    "contrast": "Builds software from specs and issues, not business-process automation."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "OpenAI Symphony",
+    "source": "https://github.com/openai/symphony",
+    "copy": "“turns project work into isolated, autonomous implementation runs” (repo description)",
+    "contrast": "Turns issue-tracked work into coding runs; not simulation or model training."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "MetaGPT",
+    "source": "https://github.com/FoundationAgents/MetaGPT",
+    "copy": "“Code = SOP(Team)” (project philosophy)",
+    "contrast": "Makes software-team procedures executable by agents."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Kilroy",
+    "source": "https://github.com/danshapiro/kilroy",
+    "copy": "Coding-agent workflow runner (README positioning, paraphrased)",
+    "contrast": "Software delivery and orchestration; no standalone slogan verified."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "StrongDM Attractor",
+    "source": "https://github.com/strongdm/attractor",
+    "copy": "“a non-interactive Coding Agent sufficient for use in a Software Factory” (repo description)",
+    "contrast": "Software-factory building block rather than a general agent improvement layer."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "OpenZot Arcade",
+    "source": "https://github.com/openzot/arcade",
+    "copy": "“A software factory that makes browser games” (repo description)",
+    "contrast": "A concrete recurring software output; an example, not a broad substitute."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Software Factory Operator / Zuul",
+    "source": "https://github.com/softwarefactory-project/sf-operator",
+    "copy": "Software Factory deployment operator (repo description, paraphrased); [Zuul](https://zuul-ci.org/): “Project Gating”",
+    "contrast": "CI infrastructure and integration gates, not end-user agent work."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Paradev",
+    "source": "https://github.com/ParadevAI/Paradev",
+    "copy": "“an open-source Codex App and Conductor alternative” (repo description)",
+    "contrast": "Coordinates coding agents rather than training them."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "NeoSigma Auto-Harness",
+    "source": "https://github.com/neosigmaai/auto-harness",
+    "copy": "“Bring your own agent and build a self-improving agentic system.” (repo description)",
+    "contrast": "Closest language to Plurai: both foreground agent improvement."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Leeroo Kapso",
+    "source": "https://github.com/Leeroo-AI/kapso",
+    "copy": "Experiments toward an objective and learns from each run (repo description, paraphrased)",
+    "contrast": "Close improvement-loop comparison, centered on measurable experiment objectives."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Factory",
+    "source": "https://factory.com/",
+    "copy": "“AI Coding Agents for the Enterprise”",
+    "contrast": "Sells governed software delivery; self-improvement is supporting copy."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Linear",
+    "source": "https://linear.app/",
+    "copy": "“The product development system for teams and agents”",
+    "contrast": "Owns the product-work tracking layer, not general execution or training."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Paperclip",
+    "source": "https://paperclip.ing/",
+    "copy": "“A team of agents for every person.”",
+    "contrast": "A management layer for people running groups of agents."
+  },
+  {
+    "category": "Software delivery adjacency",
+    "name": "Qodo",
+    "source": "https://www.qodo.ai/",
+    "copy": "“Code review for agents.”",
+    "contrast": "One narrowly named quality gate, not general model improvement."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Agiblocks",
+    "source": "https://www.agiboo.com/",
+    "copy": "“Simplify commodity trade using Agiblocks”",
+    "contrast": "Names a specific workflow and buyer domain."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Interos",
+    "source": "https://www.interos.ai/solutions/continuous-risk-management",
+    "copy": "“Power Decisions with Continuous Risk Monitoring”",
+    "contrast": "Continuous supplier-risk monitoring, not autonomous agent learning."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Surecomp RIVO",
+    "source": "https://surecomp.com/solutions/for-financial-institutions/rivo-for-financial-institutions/",
+    "copy": "“Collaborative trade finance processing”",
+    "contrast": "A vertical workflow benchmark for trade finance."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "ICE Bonds Portfolio Auction",
+    "source": "https://www.ice.com/fixed-income-data-services/fixed-income/ice-bonds/portfolio-auction",
+    "copy": "“Customize your fixed income solution”",
+    "contrast": "Sells an auction capability in an established market."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "WALDHORN.AI",
+    "source": "https://waldhorn.ai/about",
+    "copy": "“WALDHORN.AI is where the paperwork of a music career lives.”",
+    "contrast": "Owns music contract work, not generic AI infrastructure."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Finastra Loan IQ",
+    "source": "https://www.finastra.com/lending/solutions/loan-iq",
+    "copy": "“Scale, optimize, and automate commercial and corporate lending”",
+    "contrast": "Names a regulated business process and its operational outcome."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "Fund Recs",
+    "source": "https://www.fundrecs.com/",
+    "copy": "“A smarter way to automate your entire fund operations stack”",
+    "contrast": "Direct benchmark for fund operations and reconciliation, not a general platform."
+  },
+  {
+    "category": "Vertical concept benchmarks",
+    "name": "DTCC ClaimConnect",
+    "source": "https://files.dtcc.com/download/assets/ClaimConnect/01c8785e369611f096905e09fb65ecc7",
+    "copy": "Claims matching and settlement service (service-guide description, paraphrased)",
+    "contrast": "Purpose-built claims processing; no standalone slogan verified."
+  }
+]

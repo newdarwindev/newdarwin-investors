@@ -9,3 +9,21 @@
 .comparison-card dt{margin-top:.8rem}
 .competition-validation{margin-top:2.5rem}
 @media(max-width:43rem){.comparison-grid{grid-template-columns:1fr}}
+
+/* Slogan comparison: retain real table semantics and contain scrolling on narrow screens. */
+.slogan-comparison{margin-block:2.5rem}
+.slogan-comparison>p{max-width:69ch}
+.slogan-comparison .links{margin-block:1.1rem 1.5rem}
+.slogan-group{margin-block:1.75rem;min-width:0}
+.slogan-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:.45rem}
+.slogan-table{width:100%;min-width:37rem;border-collapse:collapse;text-align:left;line-height:1.45}
+.slogan-table th,.slogan-table td{padding:.65rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+.slogan-table thead{background:var(--tint)}
+.slogan-table tbody th{width:22%;font-size:.95rem}
+.slogan-table td:nth-child(2){width:41%}
+.slogan-table tbody tr:last-child>*{border-bottom:0}
+.slogan-table tbody tr:nth-child(even){background:#f7fafa}
+@media(max-width:43rem){.slogan-scroll{margin-inline:0}.slogan-table th,.slogan-table td{padding:.55rem .65rem}}
+@media print{.slogan-scroll{overflow:visible}.slogan-table{min-width:0}.slogan-table tr{break-inside:avoid}}
+.slogan-scroll-hint{display:none}
+@media(max-width:43rem){.slogan-scroll-hint{display:block}}
