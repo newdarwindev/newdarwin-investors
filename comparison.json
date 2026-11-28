@@ -338,10 +338,10 @@
   {
     "category": "Watchlist and historical",
     "name": "Airtop",
-    "source": "https://github.com/airtop-ai",
-    "capability": "Historical managed browser comparison.",
-    "question": "Historical reference only; confirm present commercial availability before treating it as a buying alternative.",
-    "sourceLabel": "Official source"
+    "source": "https://www.airtop.ai/agent-builder",
+    "capability": "Agent Builder compiles reusable browser automations, runs them on schedules, triggers or on demand, and exposes logs and session replay. It can diagnose failures and test a repair draft; the operator chooses whether to deploy it.",
+    "question": "On a matched run with a lost write acknowledgment or a changed screen, can the best configured setup independently verify the outcome, prevent duplicates, and make recovery cost visible?",
+    "sourceLabel": "Airtop Agent Builder"
   },
   {
     "category": "Software delivery adjacency",
