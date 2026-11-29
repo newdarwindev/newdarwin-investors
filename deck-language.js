@@ -6,7 +6,8 @@
   const pages = new Set(["deck.html", "deck-ru.html", "deck-zh-hans.html", "deck-es.html", "deck-ja.html"]);
   const current = new URL(window.location.href).pathname.split("/").pop();
   if (pages.has(current)) selector.value = current;
-  selector.addEventListener("change", () => {
+  control.addEventListener("submit", (event) => {
+    event.preventDefault();
     if (!pages.has(selector.value) || selector.value === current) return;
     const destination = new URL(selector.value, window.location.href);
     destination.hash = window.location.hash;

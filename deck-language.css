@@ -6,3 +6,5 @@
 :lang(zh-Hans) .localized-deck :is(h1,h2),:lang(ja) .localized-deck :is(h1,h2){letter-spacing:normal}
 :lang(zh-Hans) .localized-deck h1,:lang(ja) .localized-deck h1{font-family:system-ui,sans-serif}
 @media print{.deck-language,.deck-language-links{display:none!important}}
+
+.deck-language button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:.35rem;padding:.45rem .65rem;min-height:44px;cursor:pointer}
