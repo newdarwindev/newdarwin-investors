@@ -1,0 +1,10 @@
+.deck-language,.deck-language-links{margin-block:0 1.25rem}
+.deck-language:not([hidden]),.deck-language-links:not([hidden]){display:flex;gap:.55rem .85rem;align-items:center;flex-wrap:wrap}
+.deck-language label{font-weight:700}
+.deck-language select{font:inherit;color:var(--ink);background:var(--white,#fff);border:1px solid var(--line);border-radius:.35rem;padding:.45rem .65rem;min-height:44px;max-width:100%}
+.localized-deck .slide h2{max-width:34ch;text-wrap:balance}
+:lang(zh-Hans) .localized-deck :is(h1,h2),:lang(ja) .localized-deck :is(h1,h2){letter-spacing:normal}
+:lang(zh-Hans) .localized-deck h1,:lang(ja) .localized-deck h1{font-family:system-ui,sans-serif}
+@media print{.deck-language,.deck-language-links{display:none!important}}
+
+.deck-language button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:.35rem;padding:.45rem .65rem;min-height:44px;cursor:pointer}

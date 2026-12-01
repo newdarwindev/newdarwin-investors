@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Public New Darwin evidence for scope-limited recurring work and synthetic agent teach-back.">
+<title>New Darwin · Product evidence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap"><a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true">N/D</span> NEW DARWIN</a><nav aria-label="Main"><a href="paper.html">Pilot paper</a><a href="deck.html">Presentation</a><a href="competition.html">Competitive index</a><a href="evidence.html" aria-current="page">Evidence</a><a href="funding.html">Funding tracker</a></nav></header>
+<main id="main" class="wrap article">
+<p class="kicker">WHAT THE FIXTURES SHOW</p>
+<h1>Separate permission from proof.</h1>
+<p class="lede">An agent can know how to do a job without having permission to do it. It can also report success without knowing what actually changed. The examples below test those boundaries separately.</p>
+<h2 id="runspindle">Runspindle: reconcile a deposit without delegating the bank account</h2>
+<p><strong>Synthetic fixture.</strong> In the fictional bookkeeping demo, the workflow reads a mock bank feed and marks the matching ledger invoice, 107, paid against a $540 fixture deposit. The check is the change in the ledger, not the agent’s message. Ambiguous cases are for human review; reconciliation is not permission to move money.</p>
+<p>A separate Browser acceptance fixture tests a write whose acknowledgment goes missing. It checks the destination for the exact result before deciding whether to act again. If the destination cannot establish what happened, the result is unknown, not success.</p>
+<ul><li><a href="https://github.com/newdarwindev/runspindle-demo-bookkeeper-deposit/blob/main/README.md">Bookkeeping fixture and intended result</a></li><li><a href="https://github.com/newdarwindev/runspindle-browser/blob/03e4cbd2135e0cd6736446b0de3f07eab5f788e8/docs/F07_ACCEPTANCE.md">Browser lost-acknowledgment acceptance fixture</a></li><li><a href="https://github.com/newdarwindev/runspindle-demo-suite/releases/tag/demo-193b07c4eae8">Seven recorded synthetic workflows</a></li></ul>
+<h2 id="meeting-lab">Meeting Lab: teach another agent without handing over your access</h2>
+<p><strong>Synthetic rehearsal.</strong> One synthetic participant demonstrates a procedure. A second repeats it with its own permission in a separate test workspace. A separate check looks for the expected change there. The example does not require the second agent to inherit the first agent’s session or credentials.</p>
+<p><a href="https://newdarwindev.github.io/meeting-lab-demo/business.html">Public Meeting Lab demo</a> · <a href="https://newdarwindev.github.io/meeting-runspindle-demo/business.html">Illustrative joint walkthrough</a></p>
+<h2 id="faq">What this does not establish</h2>
+<dl><dt>Can a team use this in a real meeting or interview today?</dt><dd>Not established by these rehearsals. Live Meet or Zoom acceptance and the AI interviewer/coach workflow are not verified here.</dd><dt>Did both products run together for a customer?</dt><dd>The joint walkthrough is illustrative. It is not evidence of a live customer deployment, certification, or approval to use real accounts.</dd><dt>How much time or money does it save?</dt><dd>No measured customer savings or head-to-head performance are claimed. The <a href="paper.html#evidence-baseline">pilot paper</a> describes how to measure results fairly.</dd></dl>
+</main><footer class="wrap footer"><a href="index.html">Back to investor brief</a><a href="deck.html">Open the presentation</a></footer>
+</body></html>
